@@ -10,9 +10,9 @@ The project is in the requirements phase.
 - **Raw inputs:** [`docs/sources/`](docs/sources/)
 - **How requirements are maintained:** [`CLAUDE.md`](CLAUDE.md)
 
+New requirements are added through pull requests so every change shows up as a diff,
+with conflicts and new open questions called out.
+
 ## License
 
 Proprietary. All rights reserved. See [`LICENSE`](LICENSE).
-
-New requirements are added through pull requests so every change shows up as a diff,
-with conflicts and new open questions called out.
