@@ -1,0 +1,61 @@
+# --- Secrets and local config (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+appsettings.*.local.json
+connectionstrings*.json
+
+# --- Data extracts, exports, generated invoices ---
+data/
+exports/
+*.csv
+*.xlsx
+*.pdf
+!docs/**/*.pdf
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.dump
+
+# --- Logs ---
+logs/
+*.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Node / web front end ---
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# --- .NET / desktop builds ---
+bin/
+obj/
+*.user
+*.suo
+.vs/
